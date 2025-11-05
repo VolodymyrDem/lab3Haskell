@@ -1,0 +1,34 @@
+cabal-version:      2.4
+name:               lab3
+version:            0.1.0.0
+synopsis:           Text processing program for programming textbook
+description:        A Haskell program for processing programming textbook text
+license:            BSD-3-Clause
+author:             Student
+maintainer:         student@example.com
+category:           Text
+extra-source-files: CHANGELOG.md
+
+executable lab3
+    main-is:          Main.hs
+    other-modules:    TextTypes
+                    , TextProcessor
+    build-depends:    base >=4.16 && <5
+                    , text
+                    , containers
+    hs-source-dirs:   src
+    default-language: Haskell2010
+    ghc-options:      -Wall
+
+test-suite lab3-test
+    type:             exitcode-stdio-1.0
+    main-is:          Test.hs
+    other-modules:    TextTypes
+                    , TextProcessor
+    build-depends:    base >=4.16 && <5
+                    , text
+                    , containers
+                    , HUnit
+    hs-source-dirs:   src, test
+    default-language: Haskell2010
+    ghc-options:      -Wall

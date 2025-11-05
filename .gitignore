@@ -1,0 +1,30 @@
+# Cabal build files
+dist/
+dist-newstyle/
+cabal-dev/
+.cabal-sandbox/
+cabal.sandbox.config
+cabal.config
+
+# Stack build files
+.stack-work/
+
+# GHC files
+*.hi
+*.o
+*.prof
+*.aux
+*.hp
+*.eventlog
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Output files
+result
+*.out
+*.log
